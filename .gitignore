@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+**/.vs/
+*.user
+*.suo
+
+# .NET
+**/bin/
+**/obj/
+
+# Node
+**/node_modules/
+**/dist/
+
+# VS Code
+.vscode/
+**/.vscode/
+
+# Logs
+*.log
+
+# Env
+.env
+.env.*
+
+# Large datasets / ML models
+*.zip
+*.rar
+*.7z
+*.pkl
+*.joblib
+*.parquet
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Ignore big dataset + model folder
+Raw Dataset/gdelt_news.csv
+Coding repository/bert_sentiment_model/

@@ -1,0 +1,11 @@
+In this project file, there are three input files in CSV format:
+
+1. "CSV": This is the initial CSV file used for Exploratory Data Analysis (EDA) 
+    and Natural Language Processing (NLP)-based sentimental analysis.
+2. "modified_csv": This file contains the modified and customized CSV data, 
+    which is utilized for correlation analysis and time series trend analysis.
+3. "sentimental_csv": The "sentimental_csv" is the output CSV file that 
+    includes sentimental indicators generated as a result of the NLP-based sentimental analysis.
+    
+Each of these files serves a distinct purpose within the project, 
+and their respective names and roles have been clarified for clarity and formality.
